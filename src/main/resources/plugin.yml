@@ -1,0 +1,12 @@
+name: GromSekira
+version: 1.0
+main: com.example.gromsekira.GromSekiraPlugin
+api-version: '1.21'
+commands:
+  gromsekira:
+    description: Выдать Гром-секиру
+    usage: /gromsekira
+    permission: gromsekira.give
+permissions:
+  gromsekira.give:
+    default: op
